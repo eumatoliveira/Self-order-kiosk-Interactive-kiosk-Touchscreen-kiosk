@@ -1,0 +1,230 @@
+<!DOCTYPE html>
+<html lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Item Customization</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,typography"></script>
+<link href="https://fonts.googleapis.com/css2?family=Speedee:wght@300;400;700&amp;family=Inter:wght@400;500;600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/icon?family=Material+Icons+Round" rel="stylesheet"/>
+<script>
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        primary: "#DA291C", // McDonald's Red
+                        secondary: "#FFC72C", // McDonald's Yellow
+                        "background-light": "#F8F8F8",
+                        "background-dark": "#121212",
+                        "surface-light": "#FFFFFF",
+                        "surface-dark": "#1E1E1E",
+                        "text-light": "#292929",
+                        "text-dark": "#E0E0E0",
+                    },
+                    fontFamily: {
+                        display: ["Inter", "sans-serif"], // Using Inter as a proxy for clean kiosk fonts
+                        body: ["Inter", "sans-serif"],
+                    },
+                    borderRadius: {
+                        DEFAULT: "0.75rem",
+                        xl: "1rem",
+                        "2xl": "1.5rem",
+                    },
+                    boxShadow: {
+                        'card': '0 4px 6px -1px rgba(0, 0, 0, 0.05), 0 2px 4px -1px rgba(0, 0, 0, 0.03)',
+                        'float': '0 10px 15px -3px rgba(0, 0, 0, 0.1), 0 4px 6px -2px rgba(0, 0, 0, 0.05)',
+                    }
+                },
+            },
+        };
+    </script>
+<style>::-webkit-scrollbar {
+            width: 6px;
+        }
+        ::-webkit-scrollbar-track {
+            background: transparent;
+        }
+        ::-webkit-scrollbar-thumb {
+            background: #cbd5e1;
+            border-radius: 10px;
+        }
+        .dark ::-webkit-scrollbar-thumb {
+            background: #475569;
+        }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-background-light dark:bg-background-dark font-body antialiased transition-colors duration-200">
+<header class="sticky top-0 z-50 bg-surface-light dark:bg-surface-dark shadow-sm border-b border-gray-200 dark:border-gray-700 px-4 py-3 flex items-center justify-between">
+<button aria-label="Go Back" class="p-2 rounded-full hover:bg-gray-100 dark:hover:bg-gray-800 text-text-light dark:text-text-dark transition-colors">
+<span class="material-icons-round text-3xl">arrow_back</span>
+</button>
+<div class="flex flex-col items-center">
+<span class="text-xs font-bold text-gray-500 dark:text-gray-400 uppercase tracking-wider">Customizing</span>
+<h1 class="text-lg font-bold text-text-light dark:text-text-dark">Big Mac®</h1>
+</div>
+<button aria-label="Cart" class="p-2 rounded-full hover:bg-gray-100 dark:hover:bg-gray-800 text-primary transition-colors relative">
+<span class="material-icons-round text-3xl">shopping_bag</span>
+<span class="absolute top-1 right-1 bg-secondary text-black text-xs font-bold w-5 h-5 flex items-center justify-center rounded-full shadow-sm">2</span>
+</button>
+</header>
+<main class="pb-32 max-w-lg mx-auto">
+<section class="bg-surface-light dark:bg-surface-dark mb-4 pb-6 pt-4 flex flex-col items-center justify-center relative shadow-sm">
+<div class="w-64 h-64 relative mb-4">
+<img alt="Big Mac Burger" class="w-full h-full object-contain drop-shadow-xl animate-fade-in" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAnrtkLT8PC6gQ0o-xuNHSjtYGn6wALYZ5yKoyymgOuObNS-ToPnjgn0cnTQyu0ikwJ_g-Mo8beovvMTbkRVfkUPCQyn43FezY2aY8p0XQY5z5qlbZof76myXONVbnHoAUPbN5OUK8W9k7UXP8ZP4Q-oBDfKz8ndYTO556sE7ysaJW5i2CFyNNRWrCcgvoytNTT30YmuKc66fVR4CZB0NFCLzCwBt1HY9hVR35SJXUF_0AEUKeSpeaj9yQYSfxBPHnoSZjcRz0XCc0"/>
+</div>
+<div class="flex items-center space-x-2 mb-2">
+<span class="bg-secondary text-black text-xs font-bold px-2 py-1 rounded uppercase">Best Seller</span>
+<span class="bg-gray-100 dark:bg-gray-800 text-gray-600 dark:text-gray-300 text-xs font-bold px-2 py-1 rounded">550 Cal</span>
+</div>
+<h2 class="text-3xl font-bold text-text-light dark:text-text-dark mb-1">$5.99</h2>
+<p class="text-gray-500 dark:text-gray-400 text-sm text-center px-8">Mouthwatering perfection starts with two 100% pure beef patties and Big Mac® sauce sandwiched between a sesame seed bun.</p>
+</section>
+<section class="px-4 mb-6">
+<h3 class="text-lg font-bold text-text-light dark:text-text-dark mb-3">Make it a Meal?</h3>
+<div class="grid grid-cols-2 gap-4">
+<label class="cursor-pointer relative group">
+<input class="peer sr-only" name="meal_type" type="radio"/>
+<div class="p-4 rounded-xl border-2 border-gray-200 dark:border-gray-700 bg-surface-light dark:bg-surface-dark peer-checked:border-secondary peer-checked:bg-yellow-50 dark:peer-checked:bg-yellow-900/10 transition-all h-full flex flex-col items-center text-center shadow-card">
+<div class="w-20 h-20 mb-2">
+<img alt="Sandwich Only" class="w-full h-full object-contain" src="https://lh3.googleusercontent.com/aida-public/AB6AXuA2K__E1DGfSJDHaLlCRYdeJCKWHIV_UGdKcHZAO_ze-A3bFNQUEEwguQAnHo9CoIGdpGSilYi817LVZtVsKEMJLFzFkT1244yUwnonaB5Gs7XWlz4mwnty2urClaUo5bFN67TG6MTeTWzgMPu-nlfbczUh6snEyMX4IplbczPTycGFBturybRhCKpsXkFC__kxO7uoLlpDvVffkV0OYbd-I-m94kzgcWad-aGV3LF20G9ipSikfLz-qZXDDamYKSjxKUg-PvK8C74"/>
+</div>
+<span class="font-bold text-text-light dark:text-text-dark">Sandwich Only</span>
+<span class="text-sm text-gray-500 dark:text-gray-400 mt-1">No sides</span>
+<div class="absolute top-3 right-3 w-6 h-6 rounded-full border-2 border-gray-300 dark:border-gray-600 peer-checked:border-secondary peer-checked:bg-secondary flex items-center justify-center">
+<span class="material-icons-round text-white text-sm opacity-0 peer-checked:opacity-100">check</span>
+</div>
+</div>
+</label>
+<label class="cursor-pointer relative group">
+<input checked="" class="peer sr-only" name="meal_type" type="radio"/>
+<div class="p-4 rounded-xl border-2 border-secondary bg-surface-light dark:bg-surface-dark bg-yellow-50 dark:bg-yellow-900/10 transition-all h-full flex flex-col items-center text-center shadow-card ring-2 ring-secondary ring-offset-2 ring-offset-background-light dark:ring-offset-background-dark">
+<div class="w-24 h-20 mb-2 flex justify-center items-end -space-x-4">
+<img alt="Sandwich" class="w-16 object-contain z-10" src="https://lh3.googleusercontent.com/aida-public/AB6AXuB26o1_HjbHw6ftEXSJ-jChxi7TsE4zwkq-wrxHHqauKsQ289gZRoPMYpAozBEOge34qoF3GP1P9crKBi82m68IMMG-O-pqFIBlMipkfcQvXlVhQiJzxhiZ7neKkeFuiNXM_dfeU3NBMCEjTK8-ifEBNbKqIYqqmXUGR-Hk5dCJv9G8aS4PDohwcrHsl1WDK_txUtJZ9SZWnqXyyDipXMUb3tRRlCmz2lUqpY9SN-TiMPYiOrkAEvixsjrGzHevHNfVgAhj8fs3UJk"/>
+<img alt="Fries" class="w-12 object-contain z-0" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDIGT206NqjGYR6KWBDQvHFUrJEnLUUf6OSS1d3mGlphG2CkAiFVbgpcaWpUMLrszZ-Zn0qBW5u8H5AYfPF4Abdvti0-53KRDF4dsoG5g-gaGrahnBg0hgGCL-iUj1iC8AkTm_KT9j1DrYbHBX5hl5m2UhXO_gXMxbTwy_gG7rUOdCbOT_qwjQAfxQskdEdYNw79Dk99fRb3cLEBcuAIhyeiqbL9oNO67uxsZHGompCOYN0w0tiY2-imY_iaeott0aBUsOHnqhogmE"/>
+<img alt="Drink" class="w-10 object-contain z-0" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDGTzVhBgNhZ8vpkzj3jAu9n4H_uE-2OOhGS9Z1S4YrT0YxrWRUWoySM1me-u6_8GBL2ZHz9pACYKhufTin-B4DldpcuryDdVoJvHAeNfWLqdV8tV4NE_DYAxL65unfPka2bbP3WeFW4tEItXekNDvhSAqtQHe6ycZkenOTE_5ubD5ZtRiJCEQC1ZKmoEKBP2uzK1AsWFZi_TzrOnlIKXvU5X9udX1UH_oQuKvu95ssDhtpIBX_t5UXMhsebckgc2HHuYsqwyux_WQ"/>
+</div>
+<span class="font-bold text-text-light dark:text-text-dark">Medium Meal</span>
+<span class="text-sm text-primary font-bold mt-1">+$3.49</span>
+<div class="absolute top-3 right-3 w-6 h-6 rounded-full border-2 border-secondary bg-secondary flex items-center justify-center">
+<span class="material-icons-round text-white text-sm">check</span>
+</div>
+</div>
+</label>
+</div>
+</section>
+<section class="px-4 mb-6">
+<div class="flex items-center justify-between mb-3">
+<h3 class="text-lg font-bold text-text-light dark:text-text-dark">Customize Ingredients</h3>
+<button class="text-primary text-sm font-bold uppercase tracking-wide">Reset All</button>
+</div>
+<div class="bg-surface-light dark:bg-surface-dark rounded-xl shadow-card divide-y divide-gray-100 dark:divide-gray-800 overflow-hidden">
+<div class="p-4 flex items-center justify-between">
+<div class="flex items-center space-x-4">
+<img alt="American Cheese" class="w-12 h-12 object-contain bg-gray-50 dark:bg-gray-800 rounded-lg p-1" src="https://lh3.googleusercontent.com/aida-public/AB6AXuB9B8LMByayXCHWU4sTJwNl2KkwlDGQrdYSfg_wOtlkFTFZfe-7UuqOCl_Ll76ZUCvica_q-yQSP0jUl7DHRwn4FSsq7Abn0avlG3suBPNCq9ITRWiUbQ1KAG9Z1jCFSb_7M--usuVjAGS9fVEPWSMwfRgcHc9BllVKaoqHWBNCYkpeC43pY2EJh_CxgknL2EFQu10zD1xm6eCMyl_XaoAKccDs_-Qs8RlGT-jgyLkjlX2J3_WQLFM_BliGBc6K5VOAPaBPKeLZ2Bw"/>
+<div>
+<p class="font-bold text-text-light dark:text-text-dark">American Cheese</p>
+<p class="text-xs text-gray-500 dark:text-gray-400">Regular</p>
+</div>
+</div>
+<div class="flex items-center bg-gray-100 dark:bg-gray-800 rounded-full p-1">
+<button aria-label="Decrease quantity" class="w-8 h-8 flex items-center justify-center rounded-full bg-white dark:bg-gray-700 text-gray-400 shadow-sm disabled:opacity-50">
+<span class="material-icons-round text-lg">remove</span>
+</button>
+<span class="w-8 text-center font-bold text-text-light dark:text-text-dark">1</span>
+<button aria-label="Increase quantity" class="w-8 h-8 flex items-center justify-center rounded-full bg-white dark:bg-gray-700 text-primary shadow-sm">
+<span class="material-icons-round text-lg">add</span>
+</button>
+</div>
+</div>
+<div class="p-4 flex items-center justify-between">
+<div class="flex items-center space-x-4">
+<img alt="Pickles" class="w-12 h-12 object-contain bg-gray-50 dark:bg-gray-800 rounded-lg p-1" src="https://lh3.googleusercontent.com/aida-public/AB6AXuA3-85Zek1V4-cU656tVIVP_DavoirO9l1Lp3MfgtSUzJg7kZIX1hZmtRnZWkiUk3_Doeng3wLjNMcudTdQ3ZUHlccQx1mMpqaUc-8PRso2-6jSVQXuch_7xFAGQrERl0RW3D_HaptwFWPYYvo2fhHInLfB1pfxzqxN9Pn3NXW54BAYwS1aUzacGn8x86r54MWIrX8YJNdpCRtl70J7H4_QQ5zHiheMy3OmCCY3FGz9dnxmjk8zu6ZiEGaGnE7sh7z8RuIVBNk0br4"/>
+<div>
+<p class="font-bold text-text-light dark:text-text-dark">Pickles</p>
+<p class="text-xs text-gray-500 dark:text-gray-400">Regular</p>
+</div>
+</div>
+<div class="flex items-center bg-gray-100 dark:bg-gray-800 rounded-full p-1">
+<button aria-label="Decrease quantity" class="w-8 h-8 flex items-center justify-center rounded-full bg-white dark:bg-gray-700 text-gray-600 dark:text-gray-300 shadow-sm hover:bg-red-50">
+<span class="material-icons-round text-lg">remove</span>
+</button>
+<span class="w-8 text-center font-bold text-text-light dark:text-text-dark">2</span>
+<button aria-label="Increase quantity" class="w-8 h-8 flex items-center justify-center rounded-full bg-white dark:bg-gray-700 text-primary shadow-sm">
+<span class="material-icons-round text-lg">add</span>
+</button>
+</div>
+</div>
+<div class="p-4 flex items-center justify-between bg-red-50 dark:bg-red-900/10">
+<div class="flex items-center space-x-4 opacity-75">
+<div class="w-12 h-12 flex items-center justify-center bg-white dark:bg-gray-800 rounded-lg text-gray-400">
+<span class="material-icons-round text-2xl">block</span>
+</div>
+<div>
+<p class="font-bold text-text-light dark:text-text-dark line-through">Onions</p>
+<p class="text-xs text-red-600 dark:text-red-400 font-bold">None</p>
+</div>
+</div>
+<div class="flex items-center bg-white dark:bg-gray-800 rounded-full p-1 border border-gray-200 dark:border-gray-700">
+<button class="w-8 h-8 flex items-center justify-center rounded-full bg-gray-100 dark:bg-gray-700 text-gray-400 cursor-not-allowed" disabled="">
+<span class="material-icons-round text-lg">remove</span>
+</button>
+<span class="w-8 text-center font-bold text-gray-400 dark:text-gray-500">0</span>
+<button aria-label="Add back" class="w-8 h-8 flex items-center justify-center rounded-full bg-primary text-white shadow-sm">
+<span class="material-icons-round text-lg">add</span>
+</button>
+</div>
+</div>
+<div class="p-4 flex items-center justify-between">
+<div class="flex items-center space-x-4">
+<img alt="Big Mac Sauce" class="w-12 h-12 object-contain bg-gray-50 dark:bg-gray-800 rounded-lg p-1" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCtv-HT0R3CytH5no0z7c2W-ubE_xEx3zdyzaBSgTKrVo68hrsk76_Jo62gq6cxhpXDhFRydymmOWEkNTg0r4XIg77Yk0GqHGAUPlpKjUZtDMQM8DC_crQBZKbRQVXcBBZPqq4VX73wTWBv12inBOoHMqRoNlYann0HTyIPug4XwpMa-7RABegL4e-SwgE3Gvg2odF_M6JRl7xhoTrD3JNhbBeUcytYAyY2gx3K8W_J8sc0MRtcqbORFn3xdky0bTAgnZTVLfVBNp8"/>
+<div>
+<p class="font-bold text-text-light dark:text-text-dark">Big Mac® Sauce</p>
+<p class="text-xs text-secondary font-bold">Extra</p>
+</div>
+</div>
+<div class="flex items-center bg-gray-100 dark:bg-gray-800 rounded-full p-1">
+<button aria-label="Decrease quantity" class="w-8 h-8 flex items-center justify-center rounded-full bg-white dark:bg-gray-700 text-gray-600 dark:text-gray-300 shadow-sm">
+<span class="material-icons-round text-lg">remove</span>
+</button>
+<span class="w-8 text-center font-bold text-text-light dark:text-text-dark">2</span>
+<button aria-label="Increase quantity" class="w-8 h-8 flex items-center justify-center rounded-full bg-white dark:bg-gray-700 text-gray-300 cursor-not-allowed" disabled="">
+<span class="material-icons-round text-lg">add</span>
+</button>
+</div>
+</div>
+</div>
+</section>
+<section class="px-4 mb-6">
+<button class="w-full bg-surface-light dark:bg-surface-dark p-4 rounded-xl shadow-card flex items-center justify-between text-left group active:bg-gray-50 dark:active:bg-gray-800 transition-colors">
+<div>
+<h3 class="font-bold text-text-light dark:text-text-dark">Special Requests?</h3>
+<p class="text-xs text-gray-500 dark:text-gray-400">Allergies, packaging preferences...</p>
+</div>
+<span class="material-icons-round text-gray-400 group-hover:text-primary transition-colors">chevron_right</span>
+</button>
+</section>
+</main>
+<footer class="fixed bottom-0 left-0 w-full bg-surface-light dark:bg-surface-dark border-t border-gray-200 dark:border-gray-700 shadow-float z-50 px-6 py-4 pb-8">
+<div class="max-w-lg mx-auto flex items-center space-x-4">
+<button class="flex-1 py-4 rounded-xl border-2 border-gray-300 dark:border-gray-600 text-gray-600 dark:text-gray-300 font-bold text-lg active:bg-gray-100 dark:active:bg-gray-800 transition-colors">
+                Cancel
+            </button>
+<button class="flex-[2] bg-primary hover:bg-red-700 text-white font-bold text-lg py-4 px-6 rounded-xl shadow-lg flex items-center justify-between active:scale-95 transition-transform">
+<span class="flex flex-col items-start text-sm font-normal opacity-90 leading-tight">
+<span>Total</span>
+<span class="font-bold text-lg">$9.48</span>
+</span>
+<span class="flex items-center">
+                    Add to Order
+                    <span class="material-icons-round ml-2">arrow_forward</span>
+</span>
+</button>
+</div>
+</footer>
+
+</body></html>

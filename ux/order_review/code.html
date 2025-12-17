@@ -1,0 +1,238 @@
+<!DOCTYPE html>
+<html lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Order Review - McDonald's Kiosk Mobile</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,typography"></script>
+<link href="https://fonts.googleapis.com/css2?family=Speedee:wght@300;400;700&amp;family=Rubik:wght@400;500;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/icon?family=Material+Icons+Round" rel="stylesheet"/>
+<script>
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        primary: "#DA291C", // McDonald's Red
+                        "primary-dark": "#B71C1C",
+                        "accent": "#FFC72C", // McDonald's Yellow
+                        "background-light": "#F8F9FA",
+                        "background-dark": "#121212",
+                        "surface-light": "#FFFFFF",
+                        "surface-dark": "#1E1E1E",
+                        "text-light": "#292929",
+                        "text-dark": "#E0E0E0",
+                    },
+                    fontFamily: {
+                        display: ['Rubik', 'sans-serif'], // Using Rubik as a friendly, readable substitute for custom brand fonts
+                        sans: ['Rubik', 'sans-serif'],
+                    },
+                    borderRadius: {
+                        DEFAULT: "12px",
+                        "xl": "16px",
+                        "2xl": "24px",
+                    },
+                    boxShadow: {
+                        'soft': '0 4px 20px -2px rgba(0, 0, 0, 0.1)',
+                        'float': '0 8px 30px -4px rgba(0, 0, 0, 0.15)',
+                    }
+                },
+            },
+        };
+    </script>
+<style>.no-scrollbar::-webkit-scrollbar {
+            display: none;
+        }
+        .no-scrollbar {
+            -ms-overflow-style: none;
+            scrollbar-width: none;
+        }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-background-light dark:bg-background-dark font-display text-text-light dark:text-text-dark min-h-screen flex flex-col antialiased selection:bg-accent selection:text-black">
+<header class="sticky top-0 z-50 bg-surface-light/95 dark:bg-surface-dark/95 backdrop-blur-md shadow-sm border-b border-gray-200 dark:border-gray-800 transition-colors duration-300">
+<div class="max-w-md mx-auto px-4 h-16 flex items-center justify-between">
+<button aria-label="Go Back" class="p-2 -ml-2 rounded-full hover:bg-gray-100 dark:hover:bg-gray-800 transition-colors">
+<span class="material-icons-round text-3xl text-gray-600 dark:text-gray-300">arrow_back</span>
+</button>
+<h1 class="text-xl font-bold tracking-tight">My Order</h1>
+<div class="w-10 h-10 flex items-center justify-center bg-accent rounded-full shadow-sm text-black font-bold text-sm">
+<span class="material-icons-round text-xl">person</span>
+</div>
+</div>
+</header>
+<main class="flex-grow max-w-md mx-auto w-full px-4 pt-6 pb-32">
+<div class="bg-surface-light dark:bg-surface-dark rounded-xl p-1 mb-6 flex shadow-sm border border-gray-100 dark:border-gray-800">
+<button class="flex-1 py-3 px-4 rounded-lg bg-primary text-white shadow-md font-bold text-sm transition-all flex items-center justify-center gap-2">
+<span class="material-icons-round text-lg">restaurant</span>
+                Eat In
+            </button>
+<button class="flex-1 py-3 px-4 rounded-lg text-gray-500 dark:text-gray-400 font-medium text-sm hover:bg-gray-50 dark:hover:bg-gray-800 transition-colors flex items-center justify-center gap-2">
+<span class="material-icons-round text-lg">shopping_bag</span>
+                Take Out
+            </button>
+</div>
+<div class="space-y-4" id="cart-items">
+<article class="bg-surface-light dark:bg-surface-dark rounded-2xl p-4 shadow-soft border border-gray-100 dark:border-gray-800 flex flex-col gap-4 relative overflow-hidden">
+<div class="flex gap-4">
+<div class="w-24 h-24 bg-gray-50 dark:bg-gray-800 rounded-xl flex-shrink-0 flex items-center justify-center p-2">
+<img alt="Big Mac Burger" class="w-full h-full object-contain mix-blend-multiply dark:mix-blend-normal" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBDi7f-SYGO55czSjLUwVHIG5x9qJWWR9AmUJ2ThYiNpK__ztjees0zkzg8GJgt84wsfK-htg8sT5Gn6JUVXvSJ2YQz2EhMAnAzdC_qfmQMdxV9u8fzJSAdI3QrmC_o7874qYsEPIzp5Gv5QBFXNZPkFBnRriKv6P-fx9Ml7PIJhYruYCbJpnpd-OtVeh6meoFtRUvnRTJBN9kz3vH8C4KddjXtkBCn-ZbDeLYQPek5374E5J1agulaWL7YkQ1uGcb0Rt4EbCF3C3M"/>
+</div>
+<div class="flex-grow flex flex-col justify-between">
+<div>
+<h3 class="font-bold text-lg leading-tight mb-1">Big Mac Meal</h3>
+<p class="text-sm text-gray-500 dark:text-gray-400 mb-2">Medium Fries, Medium Coke</p>
+<div class="flex flex-wrap gap-1">
+<span class="px-2 py-0.5 bg-yellow-100 dark:bg-yellow-900/30 text-yellow-800 dark:text-yellow-200 text-xs font-medium rounded-md">No Pickles</span>
+</div>
+</div>
+<div class="flex justify-between items-end mt-2">
+<span class="font-bold text-lg">$9.59</span>
+</div>
+</div>
+</div>
+<div class="flex items-center justify-between pt-3 border-t border-gray-100 dark:border-gray-800">
+<button class="text-primary font-bold text-sm flex items-center gap-1 py-2 px-3 hover:bg-red-50 dark:hover:bg-red-900/20 rounded-lg transition-colors">
+<span class="material-icons-round text-sm">edit</span>
+                        Customize
+                    </button>
+<div class="flex items-center bg-gray-100 dark:bg-gray-800 rounded-lg p-1 shadow-inner">
+<button aria-label="Decrease quantity" class="w-8 h-8 flex items-center justify-center bg-white dark:bg-gray-700 text-primary dark:text-red-400 rounded-md shadow-sm hover:scale-105 active:scale-95 transition-transform">
+<span class="material-icons-round text-lg">remove</span>
+</button>
+<span class="w-8 text-center font-bold text-lg">1</span>
+<button aria-label="Increase quantity" class="w-8 h-8 flex items-center justify-center bg-primary text-white rounded-md shadow-sm hover:bg-primary-dark hover:scale-105 active:scale-95 transition-all">
+<span class="material-icons-round text-lg">add</span>
+</button>
+</div>
+</div>
+</article>
+<article class="bg-surface-light dark:bg-surface-dark rounded-2xl p-4 shadow-soft border border-gray-100 dark:border-gray-800 flex flex-col gap-4">
+<div class="flex gap-4">
+<div class="w-24 h-24 bg-gray-50 dark:bg-gray-800 rounded-xl flex-shrink-0 flex items-center justify-center p-2">
+<img alt="10 Piece Chicken McNuggets" class="w-full h-full object-contain mix-blend-multiply dark:mix-blend-normal" src="https://lh3.googleusercontent.com/aida-public/AB6AXuClp7X68OKYQaeuKMPbquvHRhMZMFo-ydtB6QiVEYiJi79TxVMk1xG9pCsch-7NjNgeOJxIyvxAfzqQ9oY3U6CyiBSTQf9b0ftqd5B8RR4dlvoIDTV9kDs9gmwGCDdHEuH3oSOZYI0T6ucjtH4Xte-l1bUI9Y2qU3r42kmDCngN7ILWqd7sMb0mSMGTd4aypKpLbWX_cTs_J3-gmIeJFCifXQp4ez0dnciBNCLmce5jQIGsoSA52ZdLiC_jtTivmzJ_lwUR4UGbq14"/>
+</div>
+<div class="flex-grow flex flex-col justify-between">
+<div>
+<h3 class="font-bold text-lg leading-tight mb-1">10 Pc. McNuggets</h3>
+<p class="text-sm text-gray-500 dark:text-gray-400">Sweet 'N Sour Sauce (2)</p>
+</div>
+<div class="flex justify-between items-end mt-2">
+<span class="font-bold text-lg">$5.29</span>
+</div>
+</div>
+</div>
+<div class="flex items-center justify-between pt-3 border-t border-gray-100 dark:border-gray-800">
+<button class="text-primary font-bold text-sm flex items-center gap-1 py-2 px-3 hover:bg-red-50 dark:hover:bg-red-900/20 rounded-lg transition-colors">
+<span class="material-icons-round text-sm">edit</span>
+                        Customize
+                    </button>
+<div class="flex items-center bg-gray-100 dark:bg-gray-800 rounded-lg p-1 shadow-inner">
+<button aria-label="Decrease quantity" class="w-8 h-8 flex items-center justify-center bg-white dark:bg-gray-700 text-primary dark:text-red-400 rounded-md shadow-sm hover:scale-105 active:scale-95 transition-transform">
+<span class="material-icons-round text-lg">remove</span>
+</button>
+<span class="w-8 text-center font-bold text-lg">1</span>
+<button aria-label="Increase quantity" class="w-8 h-8 flex items-center justify-center bg-primary text-white rounded-md shadow-sm hover:bg-primary-dark hover:scale-105 active:scale-95 transition-all">
+<span class="material-icons-round text-lg">add</span>
+</button>
+</div>
+</div>
+</article>
+<article class="bg-surface-light dark:bg-surface-dark rounded-2xl p-4 shadow-soft border border-gray-100 dark:border-gray-800 flex flex-col gap-4">
+<div class="flex gap-4">
+<div class="w-24 h-24 bg-gray-50 dark:bg-gray-800 rounded-xl flex-shrink-0 flex items-center justify-center p-2">
+<img alt="Oreo McFlurry" class="w-full h-full object-contain mix-blend-multiply dark:mix-blend-normal" src="https://lh3.googleusercontent.com/aida-public/AB6AXuB0IBehaw1Ker8tEv5jpQ519FimnTHFr3pSQ33bImhm32vCjXMdBVodJxxtt_z2kyZYGhW7l6bnCFegJEx6MwD6O-GWJZuZFHYxNNOKXsM3f6KW6v9OAYGqGNYc6lt5to6-A10a0ra5gvakG8Irh3WLAtRlmDUNHnhDGrviY1Md2lrDJHUbNpUxLmu-cfE4Eg3GWrLhhvb7B8WTwXX1GEDlxBeHpGqOO-KO0jsH7N39bg-e4_0nh-irgnQg9fJ9lynVzhI-OdRGKTQ"/>
+</div>
+<div class="flex-grow flex flex-col justify-between">
+<div>
+<h3 class="font-bold text-lg leading-tight mb-1">Oreo McFlurry</h3>
+<p class="text-sm text-gray-500 dark:text-gray-400">Regular Size</p>
+</div>
+<div class="flex justify-between items-end mt-2">
+<span class="font-bold text-lg">$3.89</span>
+</div>
+</div>
+</div>
+<div class="flex items-center justify-between pt-3 border-t border-gray-100 dark:border-gray-800">
+<button class="text-red-600 dark:text-red-400 font-bold text-sm flex items-center gap-1 py-2 px-3 hover:bg-red-50 dark:hover:bg-red-900/20 rounded-lg transition-colors">
+<span class="material-icons-round text-sm">delete_outline</span>
+                        Remove
+                    </button>
+<div class="flex items-center bg-gray-100 dark:bg-gray-800 rounded-lg p-1 shadow-inner">
+<button aria-label="Decrease quantity" class="w-8 h-8 flex items-center justify-center bg-white dark:bg-gray-700 text-primary dark:text-red-400 rounded-md shadow-sm hover:scale-105 active:scale-95 transition-transform">
+<span class="material-icons-round text-lg">remove</span>
+</button>
+<span class="w-8 text-center font-bold text-lg">1</span>
+<button aria-label="Increase quantity" class="w-8 h-8 flex items-center justify-center bg-primary text-white rounded-md shadow-sm hover:bg-primary-dark hover:scale-105 active:scale-95 transition-all">
+<span class="material-icons-round text-lg">add</span>
+</button>
+</div>
+</div>
+</article>
+</div>
+<button class="w-full mt-6 py-4 rounded-xl border-2 border-dashed border-gray-300 dark:border-gray-700 text-gray-500 dark:text-gray-400 font-bold flex items-center justify-center gap-2 hover:bg-gray-50 dark:hover:bg-gray-800 hover:border-primary transition-all group">
+<span class="material-icons-round group-hover:text-primary transition-colors">add_circle_outline</span>
+            Add More Items
+        </button>
+<div class="mt-8 mb-4">
+<h4 class="font-bold text-gray-800 dark:text-gray-200 mb-3 px-1">Complete your meal?</h4>
+<div class="flex gap-4 overflow-x-auto no-scrollbar pb-4">
+<button class="flex-shrink-0 w-32 flex flex-col bg-surface-light dark:bg-surface-dark rounded-xl p-3 shadow-sm border border-gray-100 dark:border-gray-800 relative">
+<div class="absolute top-2 right-2 w-6 h-6 bg-accent rounded-full flex items-center justify-center shadow-sm">
+<span class="material-icons-round text-sm text-black">add</span>
+</div>
+<img alt="Sundae" class="w-20 h-20 object-contain mx-auto mb-2 mix-blend-multiply dark:mix-blend-normal" src="https://lh3.googleusercontent.com/aida-public/AB6AXuC56Y4-pc5NxgKtt7Sq9f35F-CyJX_E0rtcHIB9QR2LNm4U6NYQ4GyuwsfpbHVgn-bQ6d-V0kr8pdt66292jqIK0dQf5PM7SosJItlrH-wWcCB8JNvxfGdyZMr98HyifUyJ7Z5dnczywFuzx0q5Ty07qmU-7hyg_EYaYgJ9Okrm4C1CaowO1F07J1R4qrl4K6I58FoydaTi8xyGho6wVCtNxkmrCNHyadnEy2SdYt5SwZaClMhV1_r8-YIkIDoF_7BmCEwZsWMfu-0"/>
+<span class="text-sm font-bold leading-tight line-clamp-2">Hot Fudge Sundae</span>
+<span class="text-xs text-gray-500 dark:text-gray-400 mt-1">$2.19</span>
+</button>
+<button class="flex-shrink-0 w-32 flex flex-col bg-surface-light dark:bg-surface-dark rounded-xl p-3 shadow-sm border border-gray-100 dark:border-gray-800 relative">
+<div class="absolute top-2 right-2 w-6 h-6 bg-accent rounded-full flex items-center justify-center shadow-sm">
+<span class="material-icons-round text-sm text-black">add</span>
+</div>
+<img alt="Fries" class="w-20 h-20 object-contain mx-auto mb-2 mix-blend-multiply dark:mix-blend-normal" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCyiSaHloiZKm9zwkVWM5fKLS4GNDjMjzkVTFJdu-uXP2DBEOG1UCA50mzpFCB82arH2qgQsg23M-cWPySnO98Cx2GAgRWFGk4ISVeQ-XBaqlCBcXjMZeU0EWB321zRomkXPr7LKip3kBcJs29hyN2nW-cx9gjtsuUDumM6FUD_RTBfFmkBcGuIQ3DxnVD-Dhv6yGG5bvdeDwxoZXleEh6XSd5-N6UqWo9Yepxh234jsIi7juzp3o-E8taCYIO1uZOcepog1nr5oPA"/>
+<span class="text-sm font-bold leading-tight line-clamp-2">French Fries (M)</span>
+<span class="text-xs text-gray-500 dark:text-gray-400 mt-1">$2.89</span>
+</button>
+<button class="flex-shrink-0 w-32 flex flex-col bg-surface-light dark:bg-surface-dark rounded-xl p-3 shadow-sm border border-gray-100 dark:border-gray-800 relative">
+<div class="absolute top-2 right-2 w-6 h-6 bg-accent rounded-full flex items-center justify-center shadow-sm">
+<span class="material-icons-round text-sm text-black">add</span>
+</div>
+<img alt="Apple Pie" class="w-20 h-20 object-contain mx-auto mb-2 mix-blend-multiply dark:mix-blend-normal" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBTJXWmcL60_T7c0PkuYEE0kSwCnZQUsu_diHlYDwOoWlqqLClEEBTxU8KsQw4QoevlTtNI1EpSwUDYlYeQNPQkEVVyJTvRgir7f8wmtudE7l1GGHJMW7rmBFQridIvaDnOfUzr-aWZbXd6EUfSyFUozzCL_vVwf9RpJH77MmcNV1o2nc2QPvPFe7mB01VtcC-SYxX3dayGA1C6lBdeepjxJJCGBHYfyO80dJO0y832k2Zx_M04sPL5edaoH4AMskYbn3ZwoDB_Wdc"/>
+<span class="text-sm font-bold leading-tight line-clamp-2">Baked Apple Pie</span>
+<span class="text-xs text-gray-500 dark:text-gray-400 mt-1">$1.29</span>
+</button>
+</div>
+</div>
+</main>
+<div class="fixed bottom-0 w-full z-40">
+<div class="absolute -top-12 left-0 w-full h-12 bg-gradient-to-t from-background-light dark:from-background-dark to-transparent pointer-events-none"></div>
+<div class="bg-surface-light dark:bg-surface-dark shadow-float border-t border-gray-200 dark:border-gray-800 rounded-t-3xl max-w-md mx-auto p-5 pb-8">
+<div class="flex justify-between items-center mb-2 text-sm">
+<span class="text-gray-500 dark:text-gray-400">Subtotal</span>
+<span class="font-medium">$18.77</span>
+</div>
+<div class="flex justify-between items-center mb-2 text-sm">
+<span class="text-gray-500 dark:text-gray-400">Tax</span>
+<span class="font-medium">$1.50</span>
+</div>
+<div class="flex justify-between items-center mb-6 pt-3 border-t border-dashed border-gray-200 dark:border-gray-700">
+<span class="font-bold text-xl">Total</span>
+<span class="font-extrabold text-2xl text-primary dark:text-red-500">$20.27</span>
+</div>
+<div class="flex gap-3">
+<button class="flex-1 py-4 rounded-xl border border-gray-200 dark:border-gray-700 bg-white dark:bg-gray-800 text-red-600 dark:text-red-400 font-bold text-lg hover:bg-red-50 dark:hover:bg-gray-700 transition-colors shadow-sm">
+                    Cancel
+                </button>
+<button class="flex-[2] py-4 px-6 rounded-xl bg-accent text-black font-extrabold text-lg shadow-lg hover:shadow-xl hover:bg-yellow-400 transition-all flex items-center justify-center gap-2 transform active:scale-[0.98]">
+                    Pay Now
+                    <span class="material-icons-round font-bold">arrow_forward</span>
+</button>
+</div>
+</div>
+</div>
+
+</body></html>

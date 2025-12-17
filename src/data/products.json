@@ -1,0 +1,203 @@
+{
+  "products": [
+    {
+      "id": "big-mac",
+      "name": "Big Mac",
+      "category": "burgers",
+      "price": 5.99,
+      "image": "https://images.unsplash.com/photo-1550547660-d9450f859349?w=400&q=80",
+      "description": "Two all-beef patties, special sauce, lettuce, cheese, pickles, onions on a sesame seed bun",
+      "badges": ["bestSeller"],
+      "customizations": {
+        "sizes": [
+          { "id": "regular", "name": "Regular", "priceModifier": 0 },
+          { "id": "large", "name": "Large", "priceModifier": 1.50 }
+        ],
+        "extras": [
+          { "id": "bacon", "name": "Bacon", "price": 1.00 },
+          { "id": "cheese", "name": "Extra Cheese", "price": 0.50 },
+          { "id": "pickles", "name": "Extra Pickles", "price": 0.25 }
+        ],
+        "removable": ["pickles", "onions", "lettuce", "special sauce"]
+      }
+    },
+    {
+      "id": "quarter-pounder",
+      "name": "Quarter Pounder with Cheese",
+      "category": "burgers",
+      "price": 6.49,
+      "image": "https://images.unsplash.com/photo-1572802419224-296b0aeee0d9?w=400&q=80",
+      "description": "Fresh beef quarter pound, cheese, pickles, onions, ketchup, mustard",
+      "badges": [],
+      "customizations": {
+        "sizes": [
+          { "id": "regular", "name": "Regular", "priceModifier": 0 },
+          { "id": "double", "name": "Double", "priceModifier": 3.00 }
+        ],
+        "extras": [
+          { "id": "bacon", "name": "Bacon", "price": 1.00 },
+          { "id": "cheese", "name": "Extra Cheese", "price": 0.50 }
+        ],
+        "removable": ["pickles", "onions", "ketchup", "mustard"]
+      }
+    },
+    {
+      "id": "mcchicken",
+      "name": "McChicken",
+      "category": "chicken",
+      "price": 4.49,
+      "image": "https://images.unsplash.com/photo-1606755962773-d324e0a13086?w=400&q=80",
+      "description": "Crispy chicken, lettuce, mayo on a toasted bun",
+      "badges": [],
+      "customizations": {
+        "sizes": [
+          { "id": "regular", "name": "Regular", "priceModifier": 0 }
+        ],
+        "extras": [
+          { "id": "cheese", "name": "Cheese", "price": 0.50 },
+          { "id": "bacon", "name": "Bacon", "price": 1.00 }
+        ],
+        "removable": ["lettuce", "mayo"]
+      }
+    },
+    {
+      "id": "nuggets-10",
+      "name": "Chicken McNuggets (10pc)",
+      "category": "chicken",
+      "price": 5.99,
+      "image": "https://images.unsplash.com/photo-1619894991459-95b23ddc06f7?w=400&q=80",
+      "description": "Tender, juicy chicken nuggets",
+      "badges": ["bestSeller"],
+      "customizations": {
+        "sizes": [
+          { "id": "10pc", "name": "10 Pieces", "priceModifier": 0 },
+          { "id": "20pc", "name": "20 Pieces", "priceModifier": 6.00 }
+        ],
+        "extras": [],
+        "removable": []
+      }
+    },
+    {
+      "id": "fries-medium",
+      "name": "World Famous Fries",
+      "category": "sides",
+      "price": 2.79,
+      "image": "https://images.unsplash.com/photo-1573080496219-bb080dd4f877?w=400&q=80",
+      "description": "Hot, crispy golden french fries",
+      "badges": ["bestSeller"],
+      "customizations": {
+        "sizes": [
+          { "id": "small", "name": "Small", "priceModifier": -0.50 },
+          { "id": "medium", "name": "Medium", "priceModifier": 0 },
+          { "id": "large", "name": "Large", "priceModifier": 0.80 }
+        ],
+        "extras": [],
+        "removable": []
+      }
+    },
+    {
+      "id": "coke",
+      "name": "Coca-Cola",
+      "category": "drinks",
+      "price": 2.29,
+      "image": "https://images.unsplash.com/photo-1554866585-cd94860890b7?w=400&q=80",
+      "description": "Refreshing Coca-Cola",
+      "badges": [],
+      "customizations": {
+        "sizes": [
+          { "id": "small", "name": "Small", "priceModifier": -0.40 },
+          { "id": "medium", "name": "Medium", "priceModifier": 0 },
+          { "id": "large", "name": "Large", "priceModifier": 0.60 }
+        ],
+        "extras": [],
+        "removable": []
+      }
+    },
+    {
+      "id": "mcflurry",
+      "name": "McFlurry with M&M's",
+      "category": "desserts",
+      "price": 3.49,
+      "image": "https://images.unsplash.com/photo-1563805042-7684c019e1cb?w=400&q=80",
+      "description": "Creamy soft serve with M&M's",
+      "badges": [],
+      "customizations": {
+        "sizes": [
+          { "id": "regular", "name": "Regular", "priceModifier": 0 }
+        ],
+        "extras": [
+          { "id": "oreo", "name": "Add Oreo", "price": 0.50 }
+        ],
+        "removable": []
+      }
+    },
+    {
+      "id": "egg-mcmuffin",
+      "name": "Egg McMuffin",
+      "category": "breakfast",
+      "price": 4.29,
+      "image": "https://images.unsplash.com/photo-1608039829572-78524f79c4c7?w=400&q=80",
+      "description": "Freshly cracked egg, Canadian bacon, cheese on English muffin",
+      "badges": [],
+      "customizations": {
+        "sizes": [
+          { "id": "regular", "name": "Regular", "priceModifier": 0 }
+        ],
+        "extras": [
+          { "id": "bacon", "name": "Extra Bacon", "price": 1.00 }
+        ],
+        "removable": ["cheese", "bacon"]
+      }
+    },
+    {
+      "id": "filet-o-fish",
+      "name": "Filet-O-Fish",
+      "category": "burgers",
+      "price": 5.29,
+      "image": "https://images.unsplash.com/photo-1600891964092-4316c288032e?w=400&q=80",
+      "description": "Fish filet, cheese, tartar sauce on steamed bun",
+      "badges": [],
+      "customizations": {
+        "sizes": [
+          { "id": "regular", "name": "Regular", "priceModifier": 0 }
+        ],
+        "extras": [
+          { "id": "cheese", "name": "Extra Cheese", "price": 0.50 }
+        ],
+        "removable": ["cheese", "tartar sauce"]
+      }
+    },
+    {
+      "id": "apple-pie",
+      "name": "Apple Pie",
+      "category": "desserts",
+      "price": 1.79,
+      "image": "https://images.unsplash.com/photo-1535920527002-b35e96722eb9?w=400&q=80",
+      "description": "Hot apple pie with cinnamon",
+      "badges": [],
+      "customizations": {
+        "sizes": [
+          { "id": "regular", "name": "Regular", "priceModifier": 0 }
+        ],
+        "extras": [],
+        "removable": []
+      }
+    }
+  ],
+  "combos": [
+    {
+      "id": "big-mac-combo",
+      "name": "Big Mac Meal",
+      "productIds": ["big-mac", "fries-medium", "coke"],
+      "price": 9.99,
+      "savings": 1.08
+    },
+    {
+      "id": "nuggets-combo",
+      "name": "10pc Nuggets Meal",
+      "productIds": ["nuggets-10", "fries-medium", "coke"],
+      "price": 9.99,
+      "savings": 1.08
+    }
+  ]
+}

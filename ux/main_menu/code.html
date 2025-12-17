@@ -1,0 +1,194 @@
+<!DOCTYPE html>
+<html lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>McDonald's Kiosk Menu</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,typography"></script>
+<link href="https://fonts.googleapis.com/css2?family=Speedee:wght@300;400;700&amp;family=Roboto:wght@400;500;700;900&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/icon?family=Material+Icons" rel="stylesheet"/>
+<script>
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            colors: {
+              primary: "#DB0007", // McDonald's Red
+              secondary: "#FFBC0D", // McDonald's Yellow
+              "background-light": "#F8F8F8",
+              "background-dark": "#121212",
+              "surface-light": "#FFFFFF",
+              "surface-dark": "#1E1E1E",
+              "text-light": "#292929",
+              "text-dark": "#E0E0E0",
+            },
+            fontFamily: {
+              display: ["Roboto", "Helvetica Neue", "sans-serif"],
+              body: ["Roboto", "sans-serif"],
+            },
+            borderRadius: {
+              DEFAULT: "12px",
+              'lg': "16px",
+              'xl': "24px",
+            },
+            boxShadow: {
+                'card': '0 4px 6px -1px rgba(0, 0, 0, 0.1), 0 2px 4px -1px rgba(0, 0, 0, 0.06)',
+                'card-hover': '0 10px 15px -3px rgba(0, 0, 0, 0.1), 0 4px 6px -2px rgba(0, 0, 0, 0.05)',
+            }
+          },
+        },
+      };
+    </script>
+<style>.hide-scrollbar::-webkit-scrollbar {
+            display: none;
+        }
+        .hide-scrollbar {
+            -ms-overflow-style: none;
+            scrollbar-width: none;
+        }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-background-light dark:bg-background-dark font-body antialiased min-h-screen flex flex-col">
+<header class="relative w-full h-48 md:h-64 overflow-hidden shrink-0">
+<div class="absolute inset-0 bg-black/40 z-10"></div>
+<img alt="Golden Chicken Nuggets" class="absolute inset-0 w-full h-full object-cover" src="https://lh3.googleusercontent.com/aida-public/AB6AXuB0MtS-sfsteVkn3NQQBXynlQhOjFoKMJHVzPWrYxIQ16zO3U46kvGT4fsZU376NdXyZRLp2orvlr5qPR3DqvNWIVV5EJnLxZDoI5dA0yvQ2TE-ZN4GlEB1jnz1bbpnI0MUa783nhtXXiUcAHdonOhzD3s4HJBONYg85P10JQIU4h2I7mKi4Ihynrwd7DyFi5GA_fJDkMU1m1SvXikrF7Ncb83tFDKnYOTEDiorO8Q88nKq2Az6H3Ot5NXbGXUPAvcpDI6TpG61vjo"/>
+<div class="absolute inset-0 z-20 flex flex-col justify-center px-6 text-white">
+<h1 class="text-3xl md:text-4xl font-black mb-1 drop-shadow-md font-display">Golden, tender and juicy.</h1>
+<p class="text-lg font-medium drop-shadow-sm opacity-90">Order Chicken McNuggets® today!</p>
+</div>
+</header>
+<main class="flex flex-1 overflow-hidden relative">
+<aside class="w-24 md:w-32 bg-surface-light dark:bg-surface-dark border-r border-gray-200 dark:border-gray-800 flex flex-col overflow-y-auto hide-scrollbar shrink-0 z-20 shadow-lg">
+<div class="p-4 flex justify-center items-center border-b border-gray-100 dark:border-gray-800 mb-2">
+<div class="w-12 h-12 bg-primary rounded-lg flex items-center justify-center text-secondary font-bold text-2xl shadow-sm">
+                    M
+                </div>
+</div>
+<nav class="flex flex-col space-y-2 p-2">
+<button class="flex flex-col items-center justify-center p-2 rounded-xl bg-primary/10 dark:bg-primary/20 text-primary w-full transition-transform active:scale-95">
+<span class="material-icons text-3xl mb-1">restaurant_menu</span>
+<span class="text-[10px] font-bold text-center leading-tight">Main Menu</span>
+</button>
+<button class="flex flex-col items-center justify-center p-2 rounded-xl hover:bg-gray-100 dark:hover:bg-gray-800 text-gray-500 dark:text-gray-400 w-full transition-transform active:scale-95">
+<span class="material-icons text-3xl mb-1">local_offer</span>
+<span class="text-[10px] font-bold text-center leading-tight">Deals</span>
+</button>
+<button class="flex flex-col items-center justify-center p-2 rounded-xl hover:bg-gray-100 dark:hover:bg-gray-800 text-gray-500 dark:text-gray-400 w-full transition-transform active:scale-95">
+<span class="material-icons text-3xl mb-1">history</span>
+<span class="text-[10px] font-bold text-center leading-tight">Recents</span>
+</button>
+<button class="flex flex-col items-center justify-center p-2 rounded-xl hover:bg-gray-100 dark:hover:bg-gray-800 text-gray-500 dark:text-gray-400 w-full transition-transform active:scale-95">
+<span class="material-icons text-3xl mb-1">star</span>
+<span class="text-[10px] font-bold text-center leading-tight">Favorites</span>
+</button>
+</nav>
+</aside>
+<section class="flex-1 flex flex-col h-full overflow-hidden bg-background-light dark:bg-background-dark relative">
+<div class="px-4 py-4 md:px-6 flex justify-between items-center bg-background-light/95 dark:bg-background-dark/95 backdrop-blur z-10 sticky top-0">
+<h2 class="text-2xl font-black text-text-light dark:text-text-dark font-display">Main Menu</h2>
+<button class="bg-primary text-white px-4 py-2 rounded-full font-bold shadow-md active:bg-red-700 transition-colors flex items-center gap-2">
+<span class="material-icons text-sm">local_offer</span>
+                    DEALS
+                </button>
+</div>
+<div class="flex-1 overflow-y-auto p-4 md:p-6 pb-32"> 
+<div class="grid grid-cols-2 md:grid-cols-3 gap-4">
+<button class="group bg-surface-light dark:bg-surface-dark p-4 rounded-xl shadow-card hover:shadow-card-hover transition-all active:scale-95 flex flex-col items-center text-center h-48 justify-between border border-transparent hover:border-primary/20 dark:hover:border-primary/40 relative overflow-hidden">
+<div class="absolute top-0 right-0 bg-green-600 text-white text-[10px] px-2 py-1 rounded-bl-lg font-bold uppercase tracking-wider">New</div>
+<div class="flex-1 flex items-center justify-center w-full">
+<img alt="Burgers" class="w-28 h-28 object-contain drop-shadow-xl group-hover:scale-110 transition-transform duration-300" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAa75htjf23JvQN0kDxi8fGgKY5J_VAggWLXdxlMKQ9O0W3eC0B_WdQbeYKs3h4SMbX5UWpUTl7PRR2o7veNPc1soHQiTHPxb53Jc2xIdOKL8keQqZUiGvREpQTjOV4vMIlpEQgdOEJq6b2Ik7Tlr-UHf2S3Ozn8-1he43EKxbQAwxXCnzg7grXgJwnOJZmeq1V61B6rPZXEJTH1QefDMSJ2qLmaaEa1vButG4yAeaUIoKZ7Ujtz7gB4ESXye9wkgqQQHNPr1Q-US8"/>
+</div>
+<span class="font-bold text-lg text-text-light dark:text-text-dark mt-2">Burgers</span>
+</button>
+<button class="group bg-surface-light dark:bg-surface-dark p-4 rounded-xl shadow-card hover:shadow-card-hover transition-all active:scale-95 flex flex-col items-center text-center h-48 justify-between border border-transparent hover:border-primary/20 dark:hover:border-primary/40">
+<div class="flex-1 flex items-center justify-center w-full">
+<img alt="Chicken &amp; Fish" class="w-28 h-28 object-contain drop-shadow-xl group-hover:scale-110 transition-transform duration-300" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAwpfCZDh7nDeaDvQ-g-j0Arj_Zq0FawF5k6PF2AJqYynCb-oh0J1XkuQ3xvXS2JA9UsNkJEDQVd6zYrWcu0v44KddxnTwotkCsGd0sk8HaV8X8b7dmJQfscjf85LUFlGvfK2cA3Ds_ORa76T6IdNaqWJ8SnVFxvmI76BsAqD3PTY5udYg2q8cxu47IO_2omX_39BHPpDQRPZ5ECN7tawkKrhsB0Hnmhvv72ZRTVoCNU8Fc3tCxmvCbARLGxfI_uA8vVkpHuwTIElA"/>
+</div>
+<span class="font-bold text-lg text-text-light dark:text-text-dark mt-2">Chicken &amp; Fish</span>
+</button>
+<button class="group bg-surface-light dark:bg-surface-dark p-4 rounded-xl shadow-card hover:shadow-card-hover transition-all active:scale-95 flex flex-col items-center text-center h-48 justify-between border border-transparent hover:border-primary/20 dark:hover:border-primary/40 relative overflow-hidden">
+<div class="absolute top-2 right-2 bg-pink-600 text-white rounded-md px-1.5 py-0.5 text-[10px] font-bold shadow-sm">MORE</div>
+<div class="flex-1 flex items-center justify-center w-full">
+<img alt="Breakfast" class="w-28 h-28 object-contain drop-shadow-xl group-hover:scale-110 transition-transform duration-300" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDGTHAU8f54M1SmMMFFTvtPHrYdu-qRnsYjqSMLpBCSnGAXtnKI_dCbvwUcvoamDRtIb9WlTPQZ4MN3yNUW_tsiKD-HkDTKhagLsBNHG0W3NtdC4y5Q4x1KbQ-aLBw9JteFLbh2JPCBmwLJfCMjk8hJCBkeXdwIveMo_Extz7Rpj4z0ZdsnwrIkr51Yw-gVIY256Eex1WyVy_13gnbvz5fN1mnl8zueDmvn-hBPplrkVVTFmjOEQWz7g_VQnMClW4mAFGu5AvDUnEA"/>
+</div>
+<span class="font-bold text-lg text-text-light dark:text-text-dark mt-2">Breakfast</span>
+</button>
+<button class="group bg-surface-light dark:bg-surface-dark p-4 rounded-xl shadow-card hover:shadow-card-hover transition-all active:scale-95 flex flex-col items-center text-center h-48 justify-between border border-transparent hover:border-primary/20 dark:hover:border-primary/40">
+<div class="absolute top-2 left-2 bg-black text-white rounded-full p-1 shadow-sm">
+<span class="material-icons text-[16px] block">verified</span>
+</div>
+<div class="flex-1 flex items-center justify-center w-full">
+<img alt="Signature Crafted Recipes" class="w-28 h-28 object-contain drop-shadow-xl group-hover:scale-110 transition-transform duration-300" src="https://lh3.googleusercontent.com/aida-public/AB6AXuB_3pOASJtA4psv0c004TW79C35H8Ij82SRXHTYwUVgPZfvdf5fOapIfx92wBIoU-rPlXJJH2IxiRACwEz6WMOUald8EXmqU6Zyf-ElFRhDefd12NlgS_MYiBSWWsU2ax3bK6Zf1PN7L-_Ql-eQlitgKNPdNop1f5sb8KSpQGy_pinoia1_Hhdugolhx4XQaeh3kusBO-JN_9JPAz33Etr9CbGdQ4q0A1T8JDZ4A7XCWHL8gfS6lZsVDoq7Wy2qXROPQLaKbluxjRc"/>
+</div>
+<span class="font-bold text-lg text-text-light dark:text-text-dark mt-2 leading-tight">Signature Crafted</span>
+</button>
+<button class="group bg-surface-light dark:bg-surface-dark p-4 rounded-xl shadow-card hover:shadow-card-hover transition-all active:scale-95 flex flex-col items-center text-center h-48 justify-between border border-transparent hover:border-primary/20 dark:hover:border-primary/40">
+<div class="flex-1 flex items-center justify-center w-full">
+<img alt="McCafe" class="w-28 h-28 object-contain drop-shadow-xl group-hover:scale-110 transition-transform duration-300" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCQSosnzTRz596FyVPQMnopgxasTyR6su8ckURYqtocqXNSsLlDmZa9GzUe3AfL9FqXJqn1AnTAn-Z4Hl6g28wqi_KaKP6xbbNoxpBINzYX1HOEH-Gsv11sGUCjVqjm_I5bEuTjVJQfIkBheAvq6TLB3ILju3MluLO7n6wlEr0s42nvjPEMYkA3O_AbDNXxII7-zG_g0Cz0_JUFCYYL0OEmlINE86VdiK2TBO3wSKr-j37wQsqBKCMnuVUUYufyBxy82baMvdovNBI"/>
+</div>
+<span class="font-bold text-lg text-text-light dark:text-text-dark mt-2">McCafé®</span>
+</button>
+<button class="group bg-surface-light dark:bg-surface-dark p-4 rounded-xl shadow-card hover:shadow-card-hover transition-all active:scale-95 flex flex-col items-center text-center h-48 justify-between border border-transparent hover:border-primary/20 dark:hover:border-primary/40">
+<div class="flex-1 flex items-center justify-center w-full">
+<img alt="Happy Meal" class="w-28 h-28 object-contain drop-shadow-xl group-hover:scale-110 transition-transform duration-300" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBoSMOf6UhlT9pmZkwKqaTL0hRSq32abAF-X-hJmA8_vlrVwNuNPonze0YaapS1UsKj5tL4mW2xWHWHaekF3hW8l0NH9LI7bpOgtWfzvJJs-X8d1Z4Q8dZxfb0tuX6pqAwL-fLXpgvS5trpVcSW1iteLXQgPjpT0HroKuiza8mk4rDfCDeJmXgkR3bBPPP3m__nEGZbGOPE0CBGvEsGmBV8yDyXkknQIHVvIUlu_vwJmWe91-LtCwkCSoxcxWmdCEGlK6QIlcPjSe0"/>
+</div>
+<span class="font-bold text-lg text-text-light dark:text-text-dark mt-2">Happy Meal®</span>
+</button>
+<button class="group bg-surface-light dark:bg-surface-dark p-4 rounded-xl shadow-card hover:shadow-card-hover transition-all active:scale-95 flex flex-col items-center text-center h-48 justify-between border border-transparent hover:border-primary/20 dark:hover:border-primary/40">
+<div class="flex-1 flex items-center justify-center w-full">
+<img alt="Beverages" class="w-28 h-28 object-contain drop-shadow-xl group-hover:scale-110 transition-transform duration-300" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDzqIOKAoOpUPlXL-wSVuO68g5Dn6T8wDpI8i5nWWM5MXbw8YHZgzCaon5EMSwuCV_0H2zhbdQfl70bYFvtTBJlj4l_IQDozbOGPb0IthSwSdErPUmOxEMApTXOFLsB2wqoUP5GJWfHGT1iFfcduZfUEWSoWpdBBTda0z4_zgI2b1-fy5rfKejACiqQE3SfLMmDT7TzhFdM1uH-SaG8ELdkMbgx9zQprdrBIWw1A014spWcWrB3udkZ_dAGp8JCT1UTZAJdOXTMXgQ"/>
+</div>
+<span class="font-bold text-lg text-text-light dark:text-text-dark mt-2">Beverages</span>
+</button>
+<button class="group bg-surface-light dark:bg-surface-dark p-4 rounded-xl shadow-card hover:shadow-card-hover transition-all active:scale-95 flex flex-col items-center text-center h-48 justify-between border border-transparent hover:border-primary/20 dark:hover:border-primary/40">
+<div class="flex-1 flex items-center justify-center w-full">
+<img alt="Sweet Treats" class="w-28 h-28 object-contain drop-shadow-xl group-hover:scale-110 transition-transform duration-300" src="https://lh3.googleusercontent.com/aida-public/AB6AXuB9lprsPx7sO8CrEhLmjCFfroSKTS5h46Bm9DwzsCgSwiKa_PVcPtJcIhkn4rtlFcnFxL3JYyE5DH97vzGgVb6CQb3c5xgipEVE70bc-Yhr29s1CFXpHyjD6wxnsEN7eDSNMyl_pasA9FWfZf8hM8ak4Vzr3Todqs_f-jun_TSME07jl8JI4X9BfMwXN8NgxcGhGajvklyYhyoiudfwfqrSYAp6dfYoLky8PHffgpnRpJMkA78N6oBgfmq6WF0k1QciEZ0Gs3MQDmA"/>
+</div>
+<span class="font-bold text-lg text-text-light dark:text-text-dark mt-2">Sweet Treats</span>
+</button>
+<button class="group bg-surface-light dark:bg-surface-dark p-4 rounded-xl shadow-card hover:shadow-card-hover transition-all active:scale-95 flex flex-col items-center text-center h-48 justify-between border border-transparent hover:border-primary/20 dark:hover:border-primary/40">
+<div class="flex-1 flex items-center justify-center w-full">
+<img alt="Salads" class="w-28 h-28 object-contain drop-shadow-xl group-hover:scale-110 transition-transform duration-300" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDesso3S3wSF-8tDlqjl7bNVR6tGvpnyUNWz_Gd8T1dIUAHwyS9Z4wvp00GpWgdLXJ6bE7qaZoiCf-J2BrkM-Y2_SHSzwCLmrdTHKgEVQLCDL3CgYRRpAMfSUR3M82cRHHN56mUp_1hOQsdIvFVd_Yn8OT8LX9DbBs4w2Seih1x8vBFN1YlojG3uersrrMxGNq69FikZGis-mi7Ul9fLlnPEuXpEBlvwOqjySQTJDWiifuuXis3qI3RqPx1i69hdtDxEF9ggaFr6ko"/>
+</div>
+<span class="font-bold text-lg text-text-light dark:text-text-dark mt-2">Salads</span>
+</button>
+<button class="group bg-surface-light dark:bg-surface-dark p-4 rounded-xl shadow-card hover:shadow-card-hover transition-all active:scale-95 flex flex-col items-center text-center h-48 justify-between border border-transparent hover:border-primary/20 dark:hover:border-primary/40">
+<div class="flex-1 flex items-center justify-center w-full">
+<img alt="Sides" class="w-28 h-28 object-contain drop-shadow-xl group-hover:scale-110 transition-transform duration-300" src="https://lh3.googleusercontent.com/aida-public/AB6AXuB0_SZkNQKLikeu9eJGdVYmwbeho6wfAXOT2SpQBo_D5Qp5hXtm5TFXco37MvcaF3VI5OjEE9NOJOgLXBYimAdzAg83XJHv_pTOL9q2NIsnMOxLWEzJCbhjQH2PgIll0l5psW2IR_SAxEgCp2nb3EH4kSgKkdnzx7WhDTrDH3jd9VTHQu4vbhY-iA3Jddq3uTSejLySgLPc7A-FIETXAep3Mb3lbMbYOhtcR6clrY4FkVVaK_nSf4_pnBmPU4K42SQvrSr0z_8tVZw"/>
+</div>
+<span class="font-bold text-lg text-text-light dark:text-text-dark mt-2">Sides</span>
+</button>
+</div>
+</div>
+</section>
+</main>
+<footer class="fixed bottom-0 left-0 right-0 bg-white dark:bg-[#252525] border-t border-gray-200 dark:border-gray-700 shadow-[0_-4px_6px_-1px_rgba(0,0,0,0.1)] z-50">
+<div class="bg-gray-100 dark:bg-gray-800 py-3 px-6 text-center border-b border-gray-200 dark:border-gray-700">
+<h3 class="font-bold text-lg text-primary flex items-center justify-center gap-2">
+<span class="material-icons text-xl">shopping_bag</span>
+                My Order - Eat In
+            </h3>
+</div>
+<div class="py-6 flex flex-col items-center justify-center text-gray-500 dark:text-gray-400">
+<span class="text-sm font-medium">Your order is empty</span>
+</div>
+<div class="p-4 flex gap-4 max-w-lg mx-auto w-full">
+<button class="flex-1 bg-[#B71C1C] text-white font-bold py-4 rounded-xl shadow-lg active:scale-95 transition-transform uppercase tracking-wider text-sm flex items-center justify-center gap-2">
+<span class="material-icons">cancel</span>
+                Cancel Order
+            </button>
+<button class="flex-1 bg-[#4CAF50] text-white font-bold py-4 rounded-xl shadow-lg active:scale-95 transition-transform uppercase tracking-wider text-sm flex items-center justify-center gap-2 opacity-50 cursor-not-allowed">
+<span class="material-icons">check_circle</span>
+                Done
+            </button>
+</div>
+<button aria-label="Accessibility Settings" class="absolute bottom-24 right-4 bg-blue-600 hover:bg-blue-700 text-white p-3 rounded-full shadow-lg z-50 flex items-center justify-center">
+<span class="material-icons text-2xl">accessibility_new</span>
+</button>
+</footer>
+
+</body></html>
